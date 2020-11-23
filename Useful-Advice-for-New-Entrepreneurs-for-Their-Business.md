@@ -4,7 +4,7 @@
 
 <p><a href="https://www.strategydriven.com/strategic-business-planning/"><strong>Business Reputation Management</strong></a> is not only a box which you have to do as formality or your to-do list. Strategic planning is considered as the foundation for each and everything such as your marketing and sales, your business identity, your management approach, your operations and your funding. Even strategic planning is considered by the well-established businesses so that they can grow further hand improve their margins and be ahead of their competitors.</p>
 
-<p>Operating any business can be as fulfilling their dreams, but for every businessperson, it's as difficult and impossible to handle the proceedings effectively. There are companies which provide business<a href="https://www.strategydriven.com/"><strong>advice for new entrepreneurs</strong></a> and entrepreneurs can use that advice, so get start their business on the right foot.</p>
+<p>Operating any business can be as fulfilling their dreams, but for every businessperson, it's as difficult and impossible to handle the proceedings effectively. There are companies which provide business <a href="https://www.strategydriven.com/"><strong>advice for new entrepreneurs</strong></a> and entrepreneurs can use that advice, so get start their business on the right foot.</p>
 
 <p><strong>Useful Tips for New Entrepreneurs</strong></p>
 
